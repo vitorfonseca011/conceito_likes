@@ -1,0 +1,37 @@
+import React, { useState } from 'react';
+import "./compras.css"
+
+function ListaCompras() {
+    const [compras, setCompras] = useState([]);
+    const [novaCompra, setNovaCompra] = useState("")
+
+    const adicionarCompra = () => {
+        if (novaCompra.trim() === "") return;
+        setCompras([...compras, novaCompra]);
+        setNovaCompra("");
+    };
+
+    return (
+        <div>
+            <h2>Lista de Compras</h2>
+
+            <input
+                type="text"
+                value={novaCompra}
+                onChange={(e) => setNovaCompra(e.target.value)}
+                placeholder='Digite seu produto'
+            />
+            <button className="adicionar" onClick={adicionarCompra}>Adicionar</button>
+
+            <ul>
+                    <li className='contar'>Número de itens: {compras.length}</li>
+                {compras.map((compra, index) => (
+                    <li key={index}>{compra}</li>
+                ))}
+            </ul>
+
+        </div>
+    )
+};
+
+export default ListaCompras;

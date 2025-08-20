@@ -1,0 +1,44 @@
+
+
+h2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.contador{
+    border: 4px;
+    border-color: rgb(96, 9, 177);
+    padding: 5px;
+    border-bottom: 10px;
+    background-color: rgb(148, 90, 202);
+    border-radius: 6px;
+    color: aliceblue;
+    margin: 0 2px;
+
+}
+
+.contador:hover {
+    background-color: rgb(115, 46, 194);
+
+}
+
+.mudarNome{
+    border: 4px;
+    border-color: rgb(96, 9, 177);
+    padding: 7px;
+    border-bottom: 10px;
+    background-color: rgb(148, 90, 202);
+    border-radius: 6px;
+    color: aliceblue;
+    margin: 0 2px;
+
+}
+
+.mudarNome:hover {
+    background-color: rgb(115, 46, 194);
+
+}
+
+input {
+    border: none;
+    opacity: 80%;
+}
